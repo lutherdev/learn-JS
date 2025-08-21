@@ -1,0 +1,63 @@
+
+#wrapper{
+    height: 3000px;
+}
+
+#red-box {
+    width: 100px;
+    height: 100px;
+    background-color: rgb(128, 0, 0);
+}
+
+#blue-box {
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+}
+
+#green-box {
+    width: 100px;
+    height: 100px;
+    background-color: green;
+}
+
+#purple-box {
+    width: 100px;
+    height: 100px;
+    background-color: purple;
+}
+
+#stagGroup {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 5px;
+    border: 2px solid black;
+}
+
+.stagger-box{
+    width: 50px;
+    height: 80px;
+    border: 1px solid black;
+    border-radius: 2px;
+    text-align: center;
+    line-height: 80px;
+}
+
+#yellow-box{
+    width: 100px;
+    height: 100px;
+    background-color: yellow;
+}
+
+#indigo-box{
+    width: 100px;
+    height: 100px;
+    background-color: indigo;
+}
+
+#text h1, #text2 h1{
+    opacity: 0;
+    transform: translateY(50px);
+}
