@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GSAP Animations</title>
+    <link rel="stylesheet" href="/pages/gsap/assets/css/animation.css">
+    <link rel="stylesheet" href="/assets/css/home.css">
+</head>
+<body>
+    <div id="wrapper">
+        <div id="navbar"><a href='../../index.html'>Home</a><a href='/pages/calculator/index.html'>Calculator</a><a href=''>Animation</a><a href=''>Scroll Animation</a></div>
+        <div id="main-content">
+            <h1>GSAP ANIMTIONS BASICS</h1>
+            <h3>Sample 1 to</h3>
+            <div id="red-box"></div>
+            <p>x: 250, -1 repeat and yoyo false, power1.inOut, duration 0.5</p>
+            <h3>Sample 2 from</h3>
+            <div id="blue-box"></div>
+            <p>x: 250, -1 repeat and yoyo false, power1.inOut, duration 0.5</p>
+            <h3>Sample 3 fromTo</h3>
+            <div id="green-box"></div>
+            <p>x: 0 - 250, border radius, -1 repeat and yoyo true, smooth, duration 0.5</p>
+            <h3>Sample 4 Timeline</h3>
+            <div id="purple-box">T</div>
+            <button onclick="toggleTimeline()">play/pause</button>
+            <h3>Sample 5 Staggers</h3>
+            <div id="stagGroup">
+                <div class="stagger-box">F</div>
+                <div class="stagger-box">U</div>
+                <div class="stagger-box">C</div>
+                <div class="stagger-box">K</div>
+                <div class="stagger-box">U</div>
+            </div>
+            <h3>Sample 6 ScrollTrigger (refresh if none)</h3>
+            <div id="color-box">
+                <div id="yellow-box"></div>
+                <div id="indigo-box"></div>
+            </div>
+            <h3>Sample 7 Text ON-REPEAT</h3>
+            <div id ='text'>
+                <h1>GsapText</h1>
+            </div>
+            <h3>Sample 7 Text ON-SCROLLTRIGGER</h3>
+            <div id ='text2'>
+                <h1>GsapText</h1>
+            </div>
+            
+            <h1>PAGES CREATED WITH ANIMATIONS</h1>
+            <a href="">mypage</a>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="/pages/gsap/assets/js/animation.js"></script>
+</body>
+</html>
