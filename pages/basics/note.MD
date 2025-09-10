@@ -9,10 +9,23 @@
 ## DOM TRAVERSAL / SELECTING ELEMENTS
 1. Collections
 - getElementById = returns 1 node
-- getElementsByClassName = returns collection (live list of node) (might need Array.from)
+- getElementsByClassName = returns HTMLcollection (live list of node) (might need Array.from)
 - getElementsByTagName = returns collection (live)
 - querySelector = return first exact one node
 - querySelectorAll = returns nodelist (static)
+
+# DOM EVENTS
+- "click" → when an element is clicked
+- "mouseover" → when mouse hovers
+- "mouseout" → when mouse leaves
+- "keydown" → when a key is pressed
+- "keyup" → when a key is released
+- "input" → when typing inside input field
+- "submit" → when a form is submitted
+# DOM EVENT LISTENERS 
+- addEventListener
+- bubbling
+- delegation
 
 ## DOM Manipulate
 ## DOM Event Listener
