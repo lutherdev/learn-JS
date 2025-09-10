@@ -20,10 +20,14 @@ for (p of parentAll){
 console.log('Creating new grandparent and cloning the parent and its child');
 
 const newGrand = document.createElement('div');
+newGrand.append('new 2 GRANDPARENT');
 newGrand.className = 'grandparent';
 body.append(newGrand);
 
 for (let p of parentAll) {
+    p.addEventListener('mouseover', ()=>{
+        p.style.backgroundColor = "red";
+    })
 const parentclone = p.cloneNode(true);
 newGrand.append(parentclone);
 }
